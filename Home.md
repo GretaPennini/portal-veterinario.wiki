@@ -36,7 +36,3 @@ Las decisiones técnicas pendientes de consenso se actualizarán conforme avance
 La Wiki es un espacio de trabajo colaborativo.
 
 Cada integrante del equipo será responsable de documentar y mantener actualizada la información correspondiente a las tareas que realice.
-
----
-
-Proyecto intermodular · 2º DAW · Curso 2026/2027
