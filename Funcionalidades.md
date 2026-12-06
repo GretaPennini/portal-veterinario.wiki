@@ -39,6 +39,8 @@ La aplicación se dividirá en diferentes módulos funcionales para facilitar su
 
 ### Tienda online
 
+Su implementación estará condicionada al tiempo disponible durante el desarrollo.
+
 - Catálogo de productos para mascotas.
 - Gestión de categorías.
 - Gestión de precios.
@@ -57,7 +59,11 @@ La aplicación se dividirá en diferentes módulos funcionales para facilitar su
 
 ## Diagrama de casos de uso
 
-Pendiente de elaboración.
+El diagrama de casos de uso se encuentra disponible en el repositorio en formato PNG y Draw.io.
+
+![Diagrama de casos de uso](https://raw.githubusercontent.com/GretaPennini/portal-veterinario/develop/docs/diagramas/DiagramaDeCasosDeUso.png)
+
+[Consultar archivo editable](https://github.com/GretaPennini/portal-veterinario/blob/develop/docs/diagramas/DiagramaDeCasosDeUso.drawio)
 
 ## Mantenimiento
 
@@ -65,7 +71,7 @@ Cada responsable deberá documentar las funcionalidades desarrolladas, actualiza
 
 ## Estado actual
 
-Las funcionalidades descritas constituyen una propuesta inicial que deberá concretarse y validarse durante la fase de diseño.
+Se ha elaborado el diagrama de casos de uso durante la fase de diseño. La implementación de los módulos funcionales queda pendiente para las siguientes fases del proyecto.
 
 ## Tarea relacionada
 
