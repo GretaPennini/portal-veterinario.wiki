@@ -2,7 +2,7 @@
 
 La estructura inicial del repositorio se ha organizado tomando como referencia el patrón MVC (Modelo-Vista-Controlador).
 
-Esta propuesta deberá revisarse una vez seleccionadas las tecnologías definitivas.
+Para su desarrollo se han seleccionado PHP nativo, MariaDB y PDO, junto con HTML5, CSS3, JavaScript y Bootstrap para la interfaz.
 
 ## Componentes previstos
 
@@ -24,7 +24,6 @@ Pendiente de elaboración
 
 ## Documentación pendiente
 
-- Definir el modelo arquitectónico definitivo.
 - Identificar los componentes de la aplicación.
 - Definir la comunicación entre los componentes.
 - Organizar los módulos y sus responsabilidades.
@@ -34,7 +33,11 @@ Pendiente de elaboración
 
 ## Estado actual 
 
-Pendiente de definición y aprobación por el equipo
+Se ha preparado la estructura de directorios siguiendo el patrón MVC y se han seleccionado las tecnologías del proyecto.
+
+El entorno de desarrollo está configurado mediante Docker, con servicios de PHP, Apache, MariaDB y phpMyAdmin.
+
+La implementación de la arquitectura se realizará durante las siguientes fases del desarrollo.
 
 ## Tareas relacionadas
 
