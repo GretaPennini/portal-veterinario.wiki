@@ -1,16 +1,19 @@
 ## Propuesta tecnológica inicial
 
-Las siguientes tecnologías se plantean como posibles opciones para el desarrollo del portal veterinario.
+## Tecnologías seleccionadas
 
-| Área | Tecnología propuesta | Estado |
-| --- | --- | --- |
-| Frontend | HTML5, CSS3 y JavaScript | Pendiente de validación |
-| Framework CSS | Bootstrap | Pendiente de validación |
-| Backend | PHP nativo o Laravel | Pendiente de decisión |
-| Base de datos | MySQL | Pendiente de validación |
-| Servidor web | Apache | Pendiente de validación |
-| Contenedores | Docker y Docker Compose | Pendiente de validación |
-| Administración de base de datos | phpMyAdmin | Pendiente de validación |
+Las siguientes tecnologías han sido seleccionadas para el desarrollo del portal veterinario.
+
+| **Área** | **Tecnología** | **Estado** |
+|---|---|---|
+| Frontend | HTML5, CSS3 y JavaScript | Seleccionada |
+| Framework CSS | Bootstrap | Incorporado |
+| Backend | PHP nativo | Seleccionada |
+| Acceso a base de datos | PDO | Seleccionada |
+| Base de datos | MariaDB 10.11 | Configurada |
+| Servidor web | Apache | Configurado |
+| Contenedores | Docker y Docker Compose | Configurados |
+| Administración de base de datos | phpMyAdmin | Configurado |
 | Control de versiones | Git | En uso |
 | Repositorio remoto | GitHub | En uso |
 
@@ -25,16 +28,17 @@ Las siguientes tecnologías se plantean como posibles opciones para el desarroll
 
 ## Decisiones pendientes
 
-- Seleccionar las tecnologías definitivas.
-- Decidir si se utilizará PHP nativo o Laravel.
-- Establecer las versiones de las tecnologías seleccionadas.
 - Definir las dependencias necesarias.
-- Justificar las decisiones tecnológicas.
-- Adaptar la estructura del repositorio si fuera necesario.
+- Configurar HTTPS.
+- Centralizar la configuración de acceso a la base de datos.
 
 ## Estado actual
 
-La propuesta tecnológica es provisional y deberá ser revisada y aprobada por el equipo antes de comenzar la implementación.
+Las tecnologías principales del proyecto han sido seleccionadas y se ha preparado el entorno de desarrollo mediante Docker.
+
+Se han incorporado los recursos de Bootstrap, configurado los servicios de PHP, Apache, MariaDB y phpMyAdmin, y creado el script SQL de la base de datos.
+
+El desarrollo de las funcionalidades de la aplicación se realizará durante las siguientes fases.
 
 ## Tarea relacionada 
 
