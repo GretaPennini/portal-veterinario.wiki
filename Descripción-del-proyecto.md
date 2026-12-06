@@ -20,7 +20,8 @@ La aplicación pretende centraliza la información sanitaria de las mascotas y f
 - Seguimiento de tratamientos.
 - Gestión de citas y avisos.
 - Acceso al historial mediante autorización del propietario.
-- Tienda online de productos para mascotas.
+- Registro de accesos al historial clínico.
+- Tienda online de productos para mascotas, condicionada al tiempo disponible durante el desarrollo.
 
 ## Usuarios previstos
 
@@ -32,4 +33,4 @@ La aplicación pretende centraliza la información sanitaria de las mascotas y f
 
 ## Estado del proyecto 
 
-Actualmente se encuentra en fase de diseño. Las funcionalidades descritas están previstas para su desarrollo y todavía no están implementadas.
+Actualmente se encuentra en la fase P2, correspondiente al diseño y planificación del proyecto. Las funcionalidades descritas están previstas para su desarrollo y todavía no están implementadas.
