@@ -2,7 +2,7 @@
 
 La base de datos permitirá almacenar y relacionar la información necesaria para el funcionamiento del portal veterinario.
 
-Se propone inicialmente utilizar una base de datos relacional.
+Se ha diseñado una base de datos relacional utilizando MariaDB 10.11.
 
 ## Información prevista
 
@@ -17,14 +17,20 @@ Se propone inicialmente utilizar una base de datos relacional.
 - Tratamientos.
 - Citas.
 - Productos y categorías.
+- Pedidos y detalles de pedidos.
+- Registro de accesos.
 
 ## Modelo entidad-relación
 
-Pendiente de elaboración
+El modelo entidad-relación está formado por 21 tablas y 33 claves foráneas.
+
+![Diagrama entidad-relación](https://raw.githubusercontent.com/GretaPennini/portal-veterinario/develop/docs/diagramas/entidad-relacion.png)
 
 ## Modelo relacional
 
-Pendiente de elaboración
+El modelo relacional se encuentra disponible en formato DBML, incluyendo las tablas, atributos, claves primarias, claves foráneas y relaciones.
+
+[Consultar modelo DBML](https://github.com/GretaPennini/portal-veterinario/blob/develop/docs/diagramas/entidad-relacion.dbml)
 
 ## Diccionario de datos
 
@@ -32,23 +38,20 @@ Pendiente de elaboración
 
 ## Script SQL
 
-El script de creación de la base de datos se almacenará en el directorio `database/` del repositorio.
+El script de creación de la base de datos se encuentra almacenado en el directorio `database/` del repositorio.
+
+[Consultar script SQL](https://github.com/GretaPennini/portal-veterinario/blob/develop/database/creacion_base_datos.sql)
+
+El script ha sido ejecutado y comprobado en un contenedor Docker con MariaDB 10.11, verificando la creación de las 21 tablas y las 33 claves foráneas sin errores.
 
 ## Documentación pendiente
 
-- Identificar las entidades y sus atributos.
-- Definir las relaciones y cardinalidades.
-- Establecer las claves primarias.
-- Normalizar la base de datos.
-- Elaborar el modelo entidad-relación.
-- Elaborar el modelo relacional.
 - Crear el diccionario de datos.
-- Crear y comprobar el script SQL.
-- Validar el diseño con el equipo.
+- Revisar y adaptar el diseño si surgen nuevas necesidades durante el desarrollo.
 
 ## Estado actual
 
-Pendiente de diseño e implementación
+El diseño de la base de datos y el script SQL se encuentran completados e integrados en la rama `develop`.
 
 ## Tareas relacionadas
 
