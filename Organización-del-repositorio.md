@@ -11,6 +11,9 @@ https://github.com/GretaPennini/portal-veterinario
 | main | Versiones estables del proyecto. |
 | develop | Integración de los cambios realizados durante el desarrollo. |
 | feature/estructura-inicial | Preparación de la estructura inicial. |
+| feature/base-de-datos | Diseño y creación de la base de datos. |
+| feature/casos-de-uso | Incorporación del diagrama de casos de uso. |
+| feature/casos-de-uso-png | Incorporación del diagrama de casos de uso en PNG. |
 | feature/autenticacion | Desarrollo de la autenticación de usuarios. |
 | feature/mascotas | Desarrollo del módulo de mascotas. |
 | feature/clinicas | Desarrollo del módulo de clínicas veterinarias. |
@@ -30,12 +33,18 @@ portal-veterinario/
 │   └── views/
 ├── config/
 ├── database/
+│   └── creacion_base_datos.sql
+├── docker/
+│   ├── Dockerfile
+│   └── php.ini
 ├── docs/
+│   └── diagramas/
 ├── public/
 │   └── assets/
-│       ├── css/
-│       ├── js/
-│       └── img/
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── img/
+│   └── index.php
 ├── tests/
 ├── .dockerignore
 ├── .env.example
@@ -56,14 +65,16 @@ portal-veterinario/
 | app/views | Vistas de la aplicación. |
 | config | Archivos de configuración. |
 | database | Scripts y documentación de la base de datos. |
+| docker | Configuración del entorno Docker y PHP. |
 | docs | Documentación técnica y diagramas. |
+| docs/diagramas | Diagramas del proyecto. |
 | public | Archivos de acceso público. |
 | public/assets | Hojas de estilo, JavaScript e imágenes. |
 | tests | Pruebas de la aplicación. |
 
 ## Archivos principales
 
-| Archivo | Finalidad |
+| **Archivo** | **Finalidad** |
 | --- | --- |
 | README.md | Presentación e información general del proyecto. |
 | CONTRIBUTING.md | Normas de colaboración en el repositorio. |
@@ -71,8 +82,11 @@ portal-veterinario/
 | .gitignore | Exclusión de archivos del control de versiones. |
 | .dockerignore | Exclusión de archivos durante la construcción de imágenes Docker. |
 | .env.example | Plantilla de variables de entorno. |
-| Dockerfile | Instrucciones para construir la imagen Docker. |
+| docker/Dockerfile | Instrucciones para construir la imagen Docker. |
+| docker/php.ini | Configuración de PHP. |
 | docker-compose.yml | Configuración de los servicios del entorno. |
+| database/creacion_base_datos.sql | Script de creación de la base de datos. |
+| public/index.php | Archivo inicial de prueba de la aplicación. |
 
 ## Directorios vacíos
 
@@ -91,9 +105,11 @@ Estos archivos podrán eliminarse cuando se incorpore contenido a los directorio
 
 ## Estado actual
 
-La estructura inicial se encuentra pendiente de revisión y aprobación por el equipo antes de integrarse en `develop`.
+La estructura inicial se encuentra integrada en la rama `develop`.
 
-Los archivos de configuración de Docker se han creado, pero permanecen vacíos hasta que se decidan las tecnologías y la arquitectura definitivas.
+El entorno Docker está configurado con PHP, Apache, MariaDB 10.11 y phpMyAdmin.
+
+Se han incorporado los recursos de Bootstrap, el script SQL de creación de la base de datos y los diagramas de casos de uso, entidad-relación, clases y despliegue.
 
 ## Tareas relacionadas
 
