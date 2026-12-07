@@ -52,7 +52,6 @@ portal-veterinario/
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
 ├── docker-compose.yml
-├── Dockerfile
 └── README.md
 ```
 
