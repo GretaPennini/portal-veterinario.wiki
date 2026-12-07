@@ -9,7 +9,7 @@ Se utiliza Docker y Docker Compose para facilitar la configuración del entorno 
 ## Servicios previstos
 
 | **Servicio** | **Tecnología** | **Finalidad** | **Puerto local** |
-| --- | --- |
+| --- | --- | --- | --- |
 | Servidor web | Apache y PHP | Ejecución y acceso a la aplicación web. | 8100 |
 | Base de datos | MariaDB 10.11 |Almacenamiento persistente de la información. | 3307 |
 | Admnistración de base de datos | phpMyAdmin | Adminisración de la base de datos | 8101 |
@@ -25,6 +25,8 @@ Los servicios se comunican mediante la red interna `app-network`.
 ## Diagrama de despliegue
 
 El diagrama de despliegue se ha elaborado durante la P2 y se encuentra recogido en el apartado 3.5.4 de la memoria del proyecto.
+
+![Diagrama de despliegue](https://github.com/GretaPennini/portal-veterinario/blob/develop/docs/diagramas/diagrama-despliegue.png?raw=true)
 
 [Consultar diagrama de despliegue](https://github.com/GretaPennini/portal-veterinario/blob/develop/docs/diagramas/diagrama-despliegue.png)
 
