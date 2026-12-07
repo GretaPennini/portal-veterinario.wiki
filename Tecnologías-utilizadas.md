@@ -32,6 +32,7 @@ Las siguientes tecnologías han sido seleccionadas para el desarrollo del portal
 - Definir las dependencias necesarias.
 - Configurar HTTPS.
 - Centralizar la configuración de acceso a la base de datos.
+- Incorporar y cofigurar Laravel.
 
 ## Estado actual
 
