@@ -79,6 +79,8 @@ Las normas generales de colaboración se encuentran en CONTRIBUTING.md.
 
 ## Estado actual
 
-La metodología descrita constituye una propuesta inicial pendiente de revisión y aprobación por el equipo.
+La metodología de trabajo colaborativa e incremental se ha comenzado a aplicar durante la P2.
 
-La configuración de GitHub Projects se encuentra pendiente.
+GitHub Projects se encuentra configurado y se utiliza junto con GitHub Issues para organizar y realizar el seguimiento de las tareas del proyecto.
+
+La metodología podrá revisarse y adaptarse durante las siguientes fases del desarrollo según las necesidades del equipo.
