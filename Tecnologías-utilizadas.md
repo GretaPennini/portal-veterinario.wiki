@@ -1,5 +1,3 @@
-## Propuesta tecnológica inicial
-
 ## Tecnologías seleccionadas
 
 Las siguientes tecnologías han sido seleccionadas para el desarrollo del portal veterinario.
