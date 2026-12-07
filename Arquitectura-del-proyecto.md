@@ -2,7 +2,7 @@
 
 La estructura inicial del repositorio se ha organizado tomando como referencia el patrón MVC (Modelo-Vista-Controlador).
 
-Para su desarrollo se han seleccionado PHP nativo, MariaDB y PDO, junto con HTML5, CSS3, JavaScript y Bootstrap para la interfaz.
+Para su desarrollo se han seleccionado PHP, MariaDB y PDO, junto con HTML5, CSS3, JavaScript y Bootstrap para la interfaz. Se prevé incorporar Laravel como Framework backend durante la fase de desarrollo.
 
 ## Componentes previstos
 
@@ -29,6 +29,7 @@ Pendiente de elaboración
 - Organizar los módulos y sus responsabilidades.
 - Elaborar el diagrama de arquitectura.
 - Justificar las decisiones adoptadas.
+- Incorporar Laravel y adaptar la estructura inicial del proyecto al framework.
 - Validar la arquitectura con el equipo.
 
 ## Estado actual 
