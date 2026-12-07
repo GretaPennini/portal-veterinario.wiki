@@ -22,7 +22,7 @@ Desarrollar una aplicación web multiclínica que permita centralizar la informa
 | Clínicas | Gestión de clínicas y acceso autorizado. |
 | Historial | Registro y consulta de información veterinaria. |
 | Citas | Gestión de citas y avisos. |
-| Tienda | Gestión de productos, categorías, precios y stock. |
+| Tienda | Gestión de productos, categorías, precios y stock, condicionada al tiempo disponible. |
 
 ## Posibles ampliaciones futuras
 
@@ -40,4 +40,4 @@ Estas funcionalidades no forman parte del alcance inicial y su incorporación de
 - Conocimientos y experiencia de los integrantes.
 - Necesidad de priorizar las funcionalidades principales.
 
-El alcance definitivo se concretará durante la fase de diseño del proyecto (P2).
+El alcance definitivo se ha concretado durante la fase de diseño del proyecto (P2), priorizando las funcionalidades relacionadas con la gestión veterinaria.
