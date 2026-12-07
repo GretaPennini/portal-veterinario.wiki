@@ -8,7 +8,8 @@ Las siguientes tecnologías han sido seleccionadas para el desarrollo del portal
 |---|---|---|
 | Frontend | HTML5, CSS3 y JavaScript | Seleccionada |
 | Framework CSS | Bootstrap | Incorporado |
-| Backend | PHP nativo | Seleccionada |
+| Backend | PHP | Seleccionada |
+| Framework backend | Laravel | Pendiente de incorporacion |
 | Acceso a base de datos | PDO | Seleccionada |
 | Base de datos | MariaDB 10.11 | Configurada |
 | Servidor web | Apache | Configurado |
