@@ -6,11 +6,15 @@ La seguridad y la protección de datos serán aspectos fundamentales del portal 
 
 - Autenticación de usuarios.
 - Control de acceso mediante roles y permisos.
-- Almacenamiento seguro de contraseñas.
-- Validación de los datos introducidos en los formularios.
-- Protección frente a vulnerabilidades web.
-- Protección de las credenciales y variables de entorno.
+- Almacenamiento seguro de contraseñas mediante password_hash() y password_verify() de PHP.
+- Gestión de sesiones mediante PHP.
+- Validación de los datos introducidos en los formularios tanto en el cliente como en el servidor.
+- Prevención de inyecciones SQL mediante consultas preparadas con PDO.
+- Protección frente a ataques XSS y CSRF.
+- Protección de las credenciales mediante variables de entorno.
+- Utilización del protocolo HTTPS.
 - Realización de copias de seguridad.
+- Registro de accesos a la información veterinaria.
 
 ## Protección de datos
 
@@ -22,16 +26,17 @@ La seguridad y la protección de datos serán aspectos fundamentales del portal 
 ## Documentación pendiente
 
 - Identificar los riesgos de seguridad.
-- Definir los roles y permisos de los usuarios.
-- Establecer las medidas de protección de datos.
-- Definir los mecanismos de autenticación.
-- Establecer las medidas de prevención de vulnerabilidades.
+- Concretar los permisos asociados a cada rol.
+- Implementar los mecanismos de autenticación y gestión de sesiones.
+- Implementar las medidas de prevención de vulnerabilidades.
+- Configurar HTTPS.
 - Definir la política de copias de seguridad.
 - Validar las medidas propuestas con el equipo.
+- Realizar las pruebas de seguridad correspondientes.
 
 ## Estado actual
 
-Pendiente de análisis, definición e implementación de las medidas de seguridad.
+Medidas de seguridad iniciales definidas y documentadas durante la P2, pendientes de implementación y validación durante las siguientes fases del proyecto.
 
 ## Tarea relacionada
 
