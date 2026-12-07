@@ -5,36 +5,45 @@ El portal veterinario deberá ofrecer un interfaz accesible, intuitiva y fácil 
 ## Requisitos iniciales propuestos
 
 - Diseño adaptable a diferentes dispositivos y tamaños de pantalla.
-- Contraste adecuado entre textos y fondos.
+- Contraste mínimo de 4,5:1 para texto normal y 3:1 para texto grande.
 - Tamaño de texto legible.
-- Navegación mediante teclado.
+- Ampliación del contenido hasta un 200 % sin alterar su funcionamiento.
+- Navegación mediante teclado y orden lógico del foco.
+- Incorporación de enlaces de salto al contenido principal (skip links).
 - Textos alternativos en las imágenes que transmitan información.
-- Formularios con etiquetas identificativas.
+- Áreas táctiles de tamaño adecuado y ausencia de trampas de teclado.
+- Formularios con etiquetas identificativas e instrucciones claras.
 - Mensajes de error claros y comprensibles.
 - Estructura semántica el contenido HTML.
 - Navegación coherente entre las diferentes páginas.
 - No utilizar únicamente el color para transmitir información.
+- Compatibilidad con lectores de pantalla.
 
 ## Normativa y estándares de referencia
 
-Pendiente de determinar los criterios de accesibilidad aplicables al proyecto, tomando como referencia las pautas WCAG.
+Se tomarán como referencia las pautas de accesibilidad para el contenido web WCAG 2.1, nivel AA.
 
-## Herramientas de evaluación
+## Herramientas de evaluación previstas
 
-Pendiente de seleccionar.
+- Lighthouse.
+- Validador W3C.
+- Herramientas de desarrollo del navegador (DevTools).
+- Comprobaciones manuales de navegación mediante teclado y adaptación a diferentes dispositivos.
 
 ## Documentación pendiente
 
-- Definir los requisitos de accesibilidad.
-- Establecer los criterios de evaluación.
-- Seleccionar las herramientas de comprobación.
-- Definir las pruebas de accesibilidad.
+- Concretar los criterios de evaluación.
+- Confirmar las herramientas de comprobación.
+- Implementar los requisitos de accesibilidad.
+- Realizar las pruebas de accesibilidad.
 - Registrar los resultados y las posibles mejoras.
 - Validar los requisitos con el equipo.
 
 ## Estado actual
 
-Pendiente de definición, implementación y evaluación de los requisitos de accesibilidad.
+Requisitos iniciales de accesibilidad definidos y documentados durante la P2 en el apartado 3.8 de la memoria del proyecto.
+
+Pendiente de implementación, comprobación y validación durante las siguientes fases del desarrollo.
 
 ## Tarea relacionada
 
